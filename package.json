@@ -58,7 +58,7 @@
     "jest": "30.5.2",
     "oxfmt": "0.72.0",
     "oxlint": "1.95.0",
-    "oxlint-tsgolint": "7.0.2008",
+    "oxlint-tsgolint": "7.0.2009",
     "semantic-release": "25.0.9",
     "typescript": "7.0.2"
   },
