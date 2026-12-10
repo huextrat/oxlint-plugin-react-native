@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.48](https://github.com/huextrat/oxlint-plugin-react-native/compare/v0.2.47...v0.2.48) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update oxlint toolchain to v1.97.0 ([#214](https://github.com/huextrat/oxlint-plugin-react-native/issues/214)) ([52bf005](https://github.com/huextrat/oxlint-plugin-react-native/commit/52bf005b1d3922ed928291ac993042b0aa5c8310))
+
 ## [0.2.47](https://github.com/huextrat/oxlint-plugin-react-native/compare/v0.2.46...v0.2.47) (2026-12-03)
 
 
