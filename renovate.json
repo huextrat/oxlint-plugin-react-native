@@ -1,36 +1,19 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:best-practices"],
+  "extends": ["github>huextrat/renovate-config"],
   "enabledManagers": ["npm", "github-actions", "nvm"],
   "packageRules": [
     {
-      "description": "Keep the Oxlint toolchain compatible and automerge after CI",
+      "description": "Keep the Oxc toolchain in step and automerge it once CI passes, 0.x minors included",
       "matchManagers": ["npm"],
-      "matchPackageNames": ["@oxlint/plugins", "oxlint", "oxlint-tsgolint"],
-      "groupName": "Oxlint toolchain",
-      "automerge": true
-    },
-    {
-      "description": "Automerge stable npm updates that preserve SemVer compatibility",
-      "matchManagers": ["npm"],
-      "matchUpdateTypes": ["minor", "patch"],
-      "matchCurrentVersion": "!/^0/",
-      "automerge": true
-    },
-    {
-      "description": "Automerge pinned GitHub Action digest updates",
-      "matchManagers": ["github-actions"],
-      "matchUpdateTypes": ["digest"],
-      "automerge": true
-    },
-    {
-      "description": "Automerge Node.js updates within the current LTS line",
-      "matchManagers": ["nvm"],
-      "matchUpdateTypes": ["minor", "patch"],
+      "matchPackageNames": [
+        "@oxlint/plugins",
+        "oxlint",
+        "oxlint-tsgolint",
+        "oxfmt"
+      ],
+      "groupName": "Oxc toolchain",
       "automerge": true
     }
-  ],
-  "lockFileMaintenance": {
-    "automerge": true
-  }
+  ]
 }
