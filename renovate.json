@@ -6,7 +6,12 @@
     {
       "description": "Keep the Oxc toolchain in step and automerge it once CI passes, 0.x minors included",
       "matchManagers": ["npm"],
-      "matchPackageNames": ["@oxlint/plugins", "oxlint", "oxlint-tsgolint", "oxfmt"],
+      "matchPackageNames": [
+        "@oxlint/plugins",
+        "oxlint",
+        "oxlint-tsgolint",
+        "oxfmt"
+      ],
       "groupName": "Oxc toolchain",
       "automerge": true
     }
