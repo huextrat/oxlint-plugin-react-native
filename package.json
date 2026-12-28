@@ -54,7 +54,7 @@
     "@types/node": "24.19.5",
     "commitlint": "21.3.0",
     "conventional-commits-filter": "6.0.1",
-    "conventional-commits-parser": "7.1.5",
+    "conventional-commits-parser": "7.1.6",
     "jest": "30.5.2",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
